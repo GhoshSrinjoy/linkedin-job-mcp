@@ -8,6 +8,7 @@ clients; the same tools also come as an npm package, a REST API and a command li
 [![npm downloads](https://img.shields.io/npm/dm/linkedin-jobs-mcp.svg)](https://www.npmjs.com/package/linkedin-jobs-mcp)
 [![CI](https://github.com/GhoshSrinjoy/linkedin-job-mcp/actions/workflows/node.js.yml/badge.svg)](https://github.com/GhoshSrinjoy/linkedin-job-mcp/actions/workflows/node.js.yml)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue.svg)](https://github.com/GhoshSrinjoy/linkedin-job-mcp/blob/main/LICENSE)
+[![GhoshSrinjoy/linkedin-job-mcp MCP server](https://glama.ai/mcp/servers/GhoshSrinjoy/linkedin-job-mcp/badges/score.svg)](https://glama.ai/mcp/servers/GhoshSrinjoy/linkedin-job-mcp)
 
 ![The setup menu of the Windows app](https://raw.githubusercontent.com/GhoshSrinjoy/linkedin-job-mcp/main/docs/screenshots/setup-menu.png)
 
