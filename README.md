@@ -326,3 +326,5 @@ access can conflict with LinkedIn's User Agreement, so keep the volume low and u
 [PolyForm Noncommercial 1.0.0](https://github.com/GhoshSrinjoy/linkedin-job-mcp/blob/main/LICENSE): free for personal, research and other non-commercial use. For commercial use, ask for permission.
 
 Srinjoy Ghosh ([@GhoshSrinjoy](https://github.com/GhoshSrinjoy), ghoshsrinjoy97@gmail.com)
+
+The Ghost Job Radar has its own [project page](https://ghoshsrinjoy.github.io/projects/ghost-job-radar/). More of my work: [projects](https://ghoshsrinjoy.github.io/projects/) and [machine learning playgrounds](https://ghoshsrinjoy.github.io/spaces/) that run in your browser.
